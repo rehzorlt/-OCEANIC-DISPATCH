@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Sea Freight | Secure ATM Transit</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="tracking-sidebar">
+            <div class="header">
+                <h2><i class="fa-solid fa-anchor"></i> OCEANIC DISPATCH</h2>
+                <span class="live-badge"><i class="fa-solid fa-satellite-dish"></i> SAT-LINK ACTIVE</span>
+            </div>
+
+            <div class="tracking-card">
+                <div class="card-row">
+                    <span class="label">Container ID</span>
+                    <span class="value mono">ATM-US-NZ-992</span>
+                </div>
+                <div class="card-row">
+                    <span class="label">Manifest</span>
+                    <span class="value highlight">ATM UNIT (DIEBOLD S7)</span>
+                </div>
+                <div class="card-row">
+                    <span class="label">Sender</span>
+                    <span class="value">Capital Global finance (California, US)</span>
+                </div>
+                <div class="card-row">
+                    <span class="label">Receiver</span>
+                    <span class="value">Moli Manase (Auckland, NZ)</span>
+                </div>
+                <div class="card-row">
+                    <span class="label">Vessel</span>
+                    <span class="value">SS Pacific Voyager</span>
+                </div>
+            </div>
+
+            <div class="status-section">
+                <h3>Vessel Status</h3>
+                <div class="big-status" id="current-status-text">Locating Vessel...</div>
+                <div class="eta-box">
+                    <span>ESTIMATED ARRIVAL (PORT)</span>
+                    <strong id="eta-text">Calculating...</strong>
+                </div>
+                <div class="last-updated">Status: <span id="update-timer">Connecting...</span></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill"></div></div>
+                <ul class="timeline" id="timeline-list">
+                    <li class="active" data-step="0">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>Origin Scan</strong>
+                            <small>Port of Los Angeles, CA</small>
+                        </div>
+                    </li>
+                    <li data-step="1">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>Vessel Departure</strong>
+                            <small>Leaving West Coast USA</small>
+                        </div>
+                    </li>
+                    <li data-step="2">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>Pacific Transit</strong>
+                            <small>En route to Hawaii Coordinates</small>
+                        </div>
+                    </li>
+                    <li data-step="3">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>Equator / Date Line</strong>
+                            <small>Crossing 180th Meridian</small>
+                        </div>
+                    </li>
+                    <li data-step="4">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>South Pacific</strong>
+                            <small>Approaching Oceania</small>
+                        </div>
+                    </li>
+                    <li data-step="5">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>NZ Customs Zone</strong>
+                            <small>Awaiting Pilot Boat</small>
+                        </div>
+                    </li>
+                    <li data-step="6">
+                        <div class="dot"></div>
+                        <div class="info">
+                            <strong>Destination Port</strong>
+                            <small>Port of Auckland, NZ</small>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
