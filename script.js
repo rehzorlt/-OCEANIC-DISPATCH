@@ -9,7 +9,7 @@ const CONFIG = {
     
     // START: Dec 13, 2025 at 07:00 AM PST
     // (7:00 AM PST + 8 hours = 15:00 UTC)
-    startDateTime: new Date(Date.UTC(2025, 11, 13, 15, 0, 0)), 
+    startDateTime: new Date(Date.UTC(2025, 11, 12, 23, 12, 0)), 
 
     // END: Dec 18, 2025 at 5:39 PM PST
     // (5:39 PM = 17:39 military time)
@@ -170,4 +170,5 @@ function resetTimeline() {
 
 // Start Loop
 simulationTimerId = setInterval(updateSimulation, CONFIG.updateIntervalMs);
+
 updateSimulation();
